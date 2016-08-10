@@ -254,3 +254,13 @@
 ####　같은 효과의 명령어[Aliases]:
 #####　　- /스폰설정
 #####　　- /spawnset
+##
+### /money
+####　이코노미 명령어입니다.
+####　자세한 도움말을 원하신다면, [이곳](https://github.com/milkyway0308/Horizon-Essentials/wiki/Economy)을 클릭하세요.
+####　권한:
+#####　　- 기본 조회 노드 필요 없음
+#####　　- HorizonEssentials.Economy
+####　같은 효과의 명령어[Aliases]
+#####　　- /돈
+#####　　- /eco
