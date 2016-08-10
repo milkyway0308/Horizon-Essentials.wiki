@@ -6,7 +6,7 @@
 ##
 ###　- [호라이즌 에센셜이란?](https://github.com/milkyway0308/Horizon-Essentials/wiki/About-Horizon-Essentials/)
 ###
-###　- [명령어 목록](https://github.com/milkyway0308/Horizon-Essentials/wiki/Command/)
+###　- [명령어 목록](https://github.com/milkyway0308/Horizon-Essentials/wiki/Commands/)
 ###
 ###　- [퍼미션 목록](https://github.com/milkyway0308/Horizon-Essentials/wiki/Permission/)
 ###
