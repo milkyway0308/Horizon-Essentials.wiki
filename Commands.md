@@ -38,9 +38,87 @@
 ### /item [아이템코드/아이템이름] <개수> <옵션...>
 ####　아이템을 지급받습니다.
 ####　사용 가능한 옵션은 [이곳](https://github.com/milkyway0308/Horizon-Essentials/wiki/ItemGiveOptions)에서 볼 수 있습니다.
-####　reload를 사용할 시,파일에서 motd를 다시 불러옵니다.(기존에 있던 motd가 사라지고,파일의 motd가 불러와집니다.)
 ####　권한:
 #####　　- HorizonEssentials.GetItem
 ####　같은 효과의 명령어[Aliases]:
 #####　　- /i
 #####　　- /아이템
+##
+### /give [플레이어] [아이템코드/아이템이름] <개수> <옵션...>
+####　플레이어에게 아이템을 줍니다.
+####　사용 가능한 옵션은 [이곳](https://github.com/milkyway0308/Horizon-Essentials/wiki/ItemGiveOptions)에서 볼 수 있습니다.
+####　권한:
+#####　　- HorizonEssentials.GetItem
+####　같은 효과의 명령어[Aliases]:
+#####　　- /i
+#####　　- /아이템
+##
+### /gamemode [플레이어] <0,1,2,3...>
+####　게임모드를 변경합니다.
+####　1.5.2까지는 0(Survival),1(Creative),2(Adventure)을 사용이 가능하며,관전자 모드가 생기는 버전부터 3이 가능합니다.
+####　권한:
+#####　　- HorizonEssentials.GameMode
+####　같은 효과의 명령어[Aliases]:
+#####　　- /gm
+#####　　- /겜모
+#####　　- /게임모드
+##
+### /broadcast [내용]
+####　서버에 공지합니다.
+####　이 명령어는 칭호가 붙지 않은 상태의 내용을 띄웁니다.
+####　권한:
+#####　　- HorizonEssentials.Broadcast
+####　같은 효과의 명령어[Aliases]:
+#####　　- /알리기
+##
+### /suicide
+####　자살합니다.
+####　권한:
+#####　　- HorizonEssentials.Suicide
+####　같은 효과의 명령어[Aliases]:
+#####　　- /자살
+##
+### /say [내용]
+####　서버에 칭호가 붙은 내용을 공지합니다.
+####　권한:
+#####　　- HorizonEssentials.Say
+####　같은 효과의 명령어[Aliases]:
+#####　　- /공지
+##
+### /say [내용]
+####　서버에 칭호가 붙은 내용을 공지합니다.
+####　권한:
+#####　　- HorizonEssentials.Say
+####　같은 효과의 명령어[Aliases]:
+#####　　- /공지
+##
+### /tp [타겟 플레이어]
+####　타겟 플레이어에게로 이동합니다.
+### /tp [대상 플레이어] [타겟 플레이어]
+####　대상 플레이어를 타겟에게 이동시킵니다.
+### /tp [x] [y] [z] <월드>
+####　해당 좌표로 이동합니다.
+### /tp [플레이어] [x] [y] [z] [월드]
+####　플레이어를 해당 좌표로 이동시킵니다.
+####　권한:
+#####　　- HorizonEssentials.Teleport
+####　같은 효과의 명령어[Aliases]:
+#####　　- /teleport
+#####　　- /텔레포트
+#####　　- /tppos
+##
+### /slay [플레이어]
+####　플레이어를 죽입니다.
+####　권한:
+#####　　- HorizonEssentials.Slay
+####　같은 효과의 명령어[Aliases]:
+#####　　- /도살
+#####　　- /척살
+##
+### /kill [플레이어]
+####　메시지를 띄우지 않고 플레이어를 죽입니다.
+####　권한:
+#####　　- HorizonEssentials.Kill
+####　같은 효과의 명령어[Aliases]:
+#####　　- /암살
+#####　　- /사살
