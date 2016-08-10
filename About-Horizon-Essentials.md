@@ -10,4 +10,4 @@
 #
 #
 #
-###　　　　[**메인으로 돌아가기**](https://github.com/milkyway0308/Horizon-Essentials/wiki/Main)
+###　　　　[**메인으로 돌아가기**](https://github.com/milkyway0308/Horizon-Essentials/wiki/home)
