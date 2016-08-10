@@ -4,7 +4,7 @@
 #### 　　위에 있을수록 최신 버전입니다.
 ####
 ####　Version 1.0
-#####　　[서버 1](http://horizonactor.96.lt/Official_Release/Horizon%20Essentials%20Official%20Release%201.0.jar)     [서버 2]    (http://horizonservers.96.lt/Official_Release/Horizon%20Essentials%20Official%20Release%201.0.jar) [서버 3]    (http://rerikaflares.96.lt/Official_Release/Horizon%20Essentials%20Official%20Release%201.0.jar)
+#####　　[서버 1](http://horizonactor.96.lt/Official_Release/Horizon%20Essentials%20Official%20Release%201.0.jar)　　[서버 2]　　(http://horizonservers.96.lt/Official_Release/Horizon%20Essentials%20Official%20Release%201.0.jar) [서버 3]　　(http://rerikaflares.96.lt/Official_Release/Horizon%20Essentials%20Official%20Release%201.0.jar)
 　
 　　
 ## 　Beta Release Versions
