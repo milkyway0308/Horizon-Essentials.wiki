@@ -317,3 +317,155 @@
 #####　　- HorizonEssentials.Lag**(개발자의 실수입니다.1.1버전에 WarpList로 수정될 예정입니다.)**
 ####　같은 효과의 명령어[Aliases]
 #####　　- /워프목록
+##
+### /ignore [플레이어]
+####　플레이어의 모든 채팅과 귓속말.텔레포트 요청을 무시합니다.
+####　권한:
+#####　　- HorizonEssentials.Ignore
+####　같은 효과의 명령어[Aliases]
+#####　　- /차단
+##
+### /unignore [플레이어]
+####　플레이어의 차단을 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.Ignore
+####　같은 효과의 명령어[Aliases]
+#####　　- /차단해제
+##
+### /ignoretpa [플레이어]
+####　플레이어의 모든 채팅과 귓속말.텔레포트 요청을 무시합니다.
+####　권한:
+#####　　- HorizonEssentials.IgnoreTpa
+####　같은 효과의 명령어[Aliases]
+#####　　- /텔레포트차단
+##
+### /unignoretpa [플레이어]
+####　플레이어의 차단을 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.IgnoreTpa
+####　같은 효과의 명령어[Aliases]
+#####　　- /텔레포트차단해제
+##
+### /ignorechat [플레이어]
+####　플레이어의 모든 채팅과 귓속말.텔레포트 요청을 무시합니다.
+####　권한:
+#####　　- HorizonEssentials.IgnoreChat
+####　같은 효과의 명령어[Aliases]
+#####　　- /채팅차단
+##
+### /unignorechat [플레이어]
+####　플레이어의 차단을 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.IgnoreChat
+####　같은 효과의 명령어[Aliases]
+#####　　- /채팅차단해제
+##
+### /ignorewhisper [플레이어]
+####　플레이어의 귓속말을 차단합니다.
+####　권한:
+#####　　- HorizonEssentials.IgnoreWhisper
+####　같은 효과의 명령어[Aliases]
+#####　　- /채팅차단(1.1버전에 수정됩니다.)
+##
+### /unignorewhisper [플레이어]
+####　플레이어의 귓속말을 차단 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.IgnoreWhisper
+####　같은 효과의 명령어[Aliases]
+#####　　- /귓속말차단해제(1.1버전에 수정됩니다.)
+##
+### /fly <플레이어> <enable/disable/활성화/비활성화>
+####　플레이어의 귓속말을 차단 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.Fly(1.0버전은 제작자의 실수로 HorizonEssentials.IgnoreFly로 적용됩니다.)
+####　같은 효과의 명령어[Aliases]
+#####　　- /플라이
+#####　　- /비행
+##
+### /server [이벤트타입] [enable/disble/활성화/비활성화]
+####　플레이어의 귓속말을 차단 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.Server
+####　같은 효과의 명령어[Aliases]
+#####　　- /서버
+#####　　- /서버컨트롤러
+##
+### /top
+####　자신 위에 있는 가장 높은 블럭으로 이동합니다.
+####　권한:
+#####　　- HorizonEssentials.Top
+####　같은 효과의 명령어[Aliases]
+#####　　- /탑
+##
+### /top
+####　자신 위에 있는 가장 높은 블럭으로 이동합니다.
+####　권한:
+#####　　- HorizonEssentials.Top
+####　같은 효과의 명령어[Aliases]
+#####　　- /탑
+##
+### /jump
+####　150블럭 내의 타게팅하고 있는 블럭으로 이동합니다.
+####　권한:
+#####　　- HorizonEssentials.Jump
+####　같은 효과의 명령어[Aliases]
+#####　　- /점프
+##
+### /more
+####　들고 있는 아이템을 64개로 만듭니다.
+####　권한:
+#####　　- HorizonEssentials.More
+####　같은 효과의 명령어[Aliases]
+#####　　- /최대스택
+#####　　- /풀스택
+##
+### /feed <플레이어>
+####　플레이어의 허기를 채웁니다.
+####　플레이어를 입력하지 않을 경우,자신의 허기가 채워집니다.
+####　권한:
+#####　　- HorizonEssentials.Feed
+#####　　- HorizonEssentials.FeedOther
+#####　　- HorizonEssentials.Heal(1.0버전)
+#####　　- HorizonEssentials.HealOther(1.0버전)
+####　같은 효과의 명령어[Aliases]
+#####　　- /허기
+##
+### /book
+####　들고 있는 쓰여진 책을 책과 깃펜으로 바꿉니다.
+####　바꿀 경우,책의 이름과 내용,설명은 유지됩니다.
+####　권한:
+#####　　- HorizonEssentials.Book
+####　같은 효과의 명령어[Aliases]
+#####　　- /unsign
+#####　　- /서명지우기
+##
+### /tempban [플레이어] [시간]
+####　플레이어를 일정 시간동안 서버에서 차단시킵니다.
+####　권한:
+#####　　- HorizonEssentials.TempBan
+####　같은 효과의 명령어[Aliases]
+#####　　- /시간밴
+#####　　- /timeban
+##
+### /unban [플레이어]
+####　플레이어의 밴을 해제합니다.
+####　권한:
+#####　　- HorizonEssentials.Unban
+####　같은 효과의 명령어[Aliases]
+#####　　- /언밴
+##
+### /setjail [감옥이름]
+####　자신의 위치에 감옥을 설정합니다.
+####　
+####　권한:
+#####　　- HorizonEssentials.Unban
+####　같은 효과의 명령어[Aliases]
+#####　　- /언밴
+##
+### /jail [플레이어] [감옥이름] [시간]
+####　플레이어를 감옥에 가둡니다.　
+####　권한:
+#####　　- HorizonEssentials.CommandJail
+####　같은 효과의 명령어[Aliases]
+#####　　- /가두기
+#####　　- /스김
