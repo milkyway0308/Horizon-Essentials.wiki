@@ -468,4 +468,62 @@
 #####　　- HorizonEssentials.CommandJail
 ####　같은 효과의 명령어[Aliases]
 #####　　- /가두기
-#####　　- /스김
+#####　　- /수감
+##
+### /jail [플레이어] [감옥이름] [시간]
+####　플레이어를 감옥에 가둡니다.　
+####　권한:
+#####　　- HorizonEssentials.CommandJail
+####　같은 효과의 명령어[Aliases]
+#####　　- /가두기
+#####　　- /수감
+##
+### /jailview <플레이어>
+####　플레이어의 수감 시간을 봅니다.
+####　플레이어를 적으면 자신의 수감 시간을 봅니다.
+####　권한:
+#####　　- HorizonEssentials.CommandViewJail
+####　같은 효과의 명령어[Aliases]
+#####　　- /jailtime
+#####　　- /수감시간
+##
+### /break
+####　100블럭 내의 타게팅한 블럭을 부숩니다.　
+####　권한:
+#####　　- HorizonEssentials.CommandBreak
+####　같은 효과의 명령어[Aliases]
+#####　　- /부수기
+##
+### /clear <플레이어> <Item-ID>
+####　플레이어의 인벤토리에서 입력한 아이템 코드의 아이템을 지웁니다.
+####　아이템 ID를 입력하지 않을 시 플레이어의 인벤토리를 비웁니다.
+####　플레이어를 입력하지 않을 시,자신의 인벤토리를 비웁니다.
+####　권한:
+#####　　- HorizonEssentials.ClearInventory
+####　같은 효과의 명령어[Aliases]
+#####　　- /inventoryclear
+#####　　- /인벤청소
+#####　　- /ci
+#####　　- /clearinventory
+##
+### /summon [몬스터] [개체수] <추가 옵션..>
+### [Console] /summon [몬스터] [개체수] [플레이어] <추가 옵션..>
+####　추가 옵션과 함께,몬스터를 보고있는곳에 소환합니다.
+####　콘솔로 사용시,두번째 명령어가 적용됩니다.
+####　추가 옵션을 입력하지 않을 시,기본적인 몬스터가 소환됩니다.
+####　몬스터 추가 옵션은 [이곳](https://github.com/milkyway0308/Horizon-Essentials/wiki/Entity-Options)에서 볼수 있습니다.
+####　권한:
+#####　　- HorizonEssentials.CommandSummon
+####　같은 효과의 명령어[Aliases]
+#####　　- /mob
+#####　　- /monster
+#####　　- /소환
+#####　　- /몹
+##
+### /seen [아이피/플레이어]
+####　아이피로 접속한 플레이어 혹은 플레이어가 마지막으로 접속한 아이피를 확인합니다.
+####　권한:
+#####　　- HorizonEssentials.CommandSummon
+####　같은 효과의 명령어[Aliases]
+#####　　- /아이피
+#####　　- /ip
