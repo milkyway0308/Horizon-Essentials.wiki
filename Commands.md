@@ -523,7 +523,7 @@
 ### /seen [아이피/플레이어]
 ####　아이피로 접속한 플레이어 혹은 플레이어가 마지막으로 접속한 아이피를 확인합니다.
 ####　권한:
-#####　　- HorizonEssentials.CommandSummon
+#####　　- HorizonEssentials.CommandSeen
 ####　같은 효과의 명령어[Aliases]
 #####　　- /아이피
 #####　　- /ip
