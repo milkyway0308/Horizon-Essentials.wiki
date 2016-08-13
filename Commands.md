@@ -151,7 +151,7 @@
 ### /lag
 ####　서버의 상태를 봅니다.
 ####　권한:
-#####　　- HorizonEssentials.Whisper
+#####　　- HorizonEssentials.Lag
 ####　같은 효과의 명령어[Aliases]:
 #####　　- /서버현황
 #####　　- /serverstatus
