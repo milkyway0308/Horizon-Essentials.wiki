@@ -156,7 +156,7 @@
 #####　　- /서버현황
 #####　　- /serverstatus
 ##
-### /tpa
+### /tpa [플레이어]
 ####　텔레포트 요청을 보냅니다.
 ####　권한:
 #####　　- HorizonEssentials.Tpask
