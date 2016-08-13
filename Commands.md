@@ -430,7 +430,7 @@
 ####　자신의 위치에 감옥을 설정합니다.
 ####　
 ####　권한:
-#####　　- HorizonEssentials.Unban
+#####　　- HorizonEssentials.SetJail
 ####　같은 효과의 명령어[Aliases]
 #####　　- /감옥설정
 ##
