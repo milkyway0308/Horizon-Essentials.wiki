@@ -197,7 +197,7 @@
 ### /tpacceptall
 ####　자신에게 온 모든 텔레포트 요청을 수락합니다.
 ####　권한:
-#####　　- HorizonEssentials.TpaList
+#####　　- HorizonEssentials.Tpaccept
 ####　같은 효과의 명령어[Aliases]:
 #####　　- /티피전체수락
 #####　　- /텔레포트전체수락
@@ -206,16 +206,6 @@
 ####　플레이어의 채팅을 봉인합니다.
 ####　권한:
 #####　　- HorizonEssentials.Mute
-####　같은 효과의 명령어[Aliases]:
-#####　　- /채팅봉인
-#####　　- /뮤트
-#####　　- /아가리
-#####　　- /악아리
-##
-### /unmute [플레이어]
-####　플레이어의 채팅을 봉인 해제합니다.
-####　권한:
-#####　　- HorizonEssentials.UnMute
 ####　같은 효과의 명령어[Aliases]:
 #####　　- /채팅봉인
 #####　　- /뮤트
@@ -245,7 +235,7 @@
 ####　등록된 워프로 이동합니다.
 ####　플레이어를 미입력시,자기 자신이 이동됩니다.
 ####　권한:
-#####　　- HorizonEssentials.Setwarp
+#####　　- HorizonEssentials.Warp
 ####　같은 효과의 명령어[Aliases]:
 #####　　- /워프
 #####　　- /순간이동
